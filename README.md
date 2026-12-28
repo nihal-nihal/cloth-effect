@@ -2,9 +2,9 @@
 
 [Try it on your phone](https://nihal-nihal.github.io/cloth-effect/)
 
-Three pins hold a woven mesh under gravity. Drag any point to fold and stretch the cloth.
+A spring lattice of gradient tiles contracts and ripples back to its resting shape.
 
-**Gesture** — Pull the fabric, then let go. Use the circular arrow to reset.
+**Gesture** — Press and pull the grid, then release. Use the circular arrow to reset.
 
 A standalone HTML Canvas study by Nihal Ghotale. Inspired by [Philip Davis’s SwiftUI experiment](https://x.com/philipcdavis/status/1550133881168269312). Independent browser implementation, with no embedded reference footage or third-party runtime.
 

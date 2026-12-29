@@ -1,21 +1,15 @@
 # Cloth Effect
 
-[Try it on your phone](https://nihal-nihal.github.io/cloth-effect/)
+I wanted to see whether a grid could feel woven. Tug a corner and let go. The way the neighbouring threads catch up is my favourite part.
 
-A spring lattice of gradient tiles contracts and ripples back to its resting shape.
+![Preview](poster.jpg)
 
-**Gesture** — Press and pull the grid, then release. Use the circular arrow to reset.
+## Try it
 
-A standalone HTML Canvas study by Nihal Ghotale. Inspired by [Philip Davis’s SwiftUI experiment](https://x.com/philipcdavis/status/1550133881168269312). Independent browser implementation, with no embedded reference footage or third-party runtime.
+Press and pull the grid, then release
 
-## Run locally
+Run `python3 -m http.server 8000` in this directory and open [localhost:8000](http://localhost:8000/).
 
-Serve this folder with `python3 -m http.server 8080`, then visit http://localhost:8080.
-Use the HTTPS demo on mobile for device sensors where supported. Touch and mouse also work.
+[More experiments by Nihal Ghotale](https://nihal.digital/?view=playground)
 
-- `effect.js` contains the drawing and simulation.
-- `input.js` handles resizing, animation timing and input.
 
-## Preview
-
-[Watch the demo](./demo.mp4)
